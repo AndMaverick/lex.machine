@@ -184,4 +184,21 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 **Read the thinking:** [Nobody Signs for the Agent](https://blog.andmaverick.com/nobody-signs-for-the-agent?utm_source=github&utm_medium=repo&utm_campaign=lex.machine)
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Trust** in the AndMaverick body of work. Evidence that an AI system did what it was allowed to do, and that nobody edited the record.
+
+**Read:**
+
+- [Nobody Signs for the Agent](https://blog.andmaverick.com/nobody-signs-for-the-agent)
+
+**Next to this:**
+
+- [incident.log](https://github.com/AndMaverick/incident.log). incident.log tracks failures against an SLA. lex.machine ties controls to the evidence for them.
+- [imperium](https://github.com/AndMaverick/imperium). lex.machine maps controls to evidence. Imperium produces the execution records that evidence can point to.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If a system you run can fail in ways that matter, the controls belong in the architecture, not in the postmortem. I am happy to talk through yours. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=lex.machine).
